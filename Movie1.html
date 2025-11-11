@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Favorite Movie - A Silent Voice</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    /* GLOBAL */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to bottom right, #0c0c0c, #1a1a1a);
+      color: #fff;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* NAVBAR */
+    .navbar {
+      background: #0e0e0e;
+      border-bottom: 2px solid #007bff;
+    }
+    .navbar-brand {
+      color: #fdbb2d !important;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    .nav-link {
+      color: #ccc !important;
+      font-weight: 500;
+    }
+    .nav-link.active {
+      color: #fdbb2d !important;
+    }
+
+    /* HEADER */
+    header {
+      color: white;
+      text-align: center;
+      padding: 140px 20px;
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      border-bottom: 4px solid #007bff;
+    }
+    header::after {
+      content:"";
+      position:absolute;
+      top:0; left:0; right:0; bottom:0;
+      background: rgba(0,0,0,0.55);
+    }
+    header h1 {
+      position: relative;
+      font-size: 3rem;
+      z-index: 1;
+      color: #fdbb2d;
+      text-shadow: 2px 2px 6px #000;
+      letter-spacing: 1px;
+    }
+
+    /* MOVIE SECTION */
+    .movie-section {
+      padding: 60px 20px;
+      background: #101010;
+      margin: 50px auto;
+      border-radius: 16px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.6);
+      border: 1px solid #2a2a2a;
+      max-width: 1100px;
+    }
+    .movie-section h2 {
+      color: #fdbb2d;
+      text-align: center;
+      margin-bottom: 30px;
+      text-transform: uppercase;
+      font-weight: bold;
+    }
+
+    /* POSTER & VIDEO */
+    .movie-poster {
+      max-width: 100%;
+      border-radius: 10px;
+      border: 2px solid #007bff;
+      margin-bottom: 20px;
+    }
+
+    .video-wrapper {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      border-radius: 10px;
+      border: 2px solid #007bff;
+      margin-bottom: 20px;
+    }
+    .video-wrapper video {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      object-fit: cover;
+    }
+
+    /* CARD INFO */
+    .card-info {
+      background: #181818;
+      padding: 25px;
+      border-radius: 10px;
+      border: 1px solid #2a2a2a;
+      margin-top: 20px;
+    }
+    .card-info h4 {
+      color: #007bff;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+    .card-info p {
+      color: #ccc;
+      margin-bottom: 8px;
+    }
+
+    .btn-trailer {
+      background-color: #fdbb2d;
+      border: none;
+      color: #000;
+      font-weight: bold;
+      padding: 10px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #0e0e0e;
+      color: #ccc;
+      border-top: 2px solid #007bff;
+    }
+    footer a {
+      color: #fdbb2d;
+      margin: 0 10px;
+      text-decoration: none;
+      font-size: 1.2rem;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      header h1 { font-size: 2rem; }
+      .movie-section { padding: 40px 15px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="#"><i class="fas fa-film"></i> Favorite Movie</a>
+      <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html"><i class="fas fa-home text-primary"></i> Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="characters.html"><i class="fas fa-star text-warning"></i> Characters</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"><i class="fas fa-ellipsis-h"></i> More</a>
+            <ul class="dropdown-menu bg-dark">
+              <li><a class="dropdown-item text-light" href="https://en.wikipedia.org/wiki/A_Silent_Voice_(film)"><i class="fas fa-book-open text-success me-2"></i> Wikipedia</a></li>
+              <li><a class="dropdown-item text-light" href="https://myanimelist.net/anime/28851/Koe_no_Katachi"><i class="fas fa-external-link-alt text-danger me-2"></i> MyAnimeList</a></li>
+              <li><a class="dropdown-item text-light" href="Movie1.html"><i class="fas fa-film text-warning me-2"></i> Movie 1</a></li>
+              <li><a class="dropdown-item text-light" href="Movie2.html"><i class="fas fa-film text-warning me-2"></i> Movie 2</a></li>
+              <li><a class="dropdown-item text-light" href="Movie3.html"><i class="fas fa-film text-warning me-2"></i> Movie 3</a></li>
+              <li><a class="dropdown-item text-light" href="Contact.html"><i class="fas fa-envelope text-warning me-2"></i> Contact</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HEADER -->
+  <header id="movie1" style="background-image: url('image/Poster.jpg');">
+    <h1>A Silent Voice</h1>
+  </header>
+
+  <!-- MOVIE SECTION -->
+<div class="container mt-5">
+  <div class="media-container d-flex flex-wrap justify-content-center align-items-start gap-4">
+ 
+<!--test-->
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Poster -->
+<div class="container mt-5">
+  <div class="media-container d-flex flex-wrap justify-content-center align-items-start gap-4">
+    
+
+    <div class="poster-container flex-fill" style="max-width: 30%;">
+      <img src="image/Poster.jpg"
+           alt="A Silent Voice" 
+           class="img-fluid rounded shadow movie-poster w-100"
+           style="max-height: 500px; object-fit: cover;">
+    </div>
+    
+    <!-- Video -->
+<div class="video-container flex-fill" style="max-width: 80%;">
+  <div class="video-wrapper">
+    <video controls poster="image/black.png" class="w-100 rounded shadow" style="max-height: 850px; object-fit: cover;">
+      <source src="image/Trailer1.mp4" type="video/mp4">
+      Your browser does not support the video.
+    </video>
+  </div>
+</div>
+
+
+
+
+
+    <div class="card-info">
+      <h4>Movie Info</h4>
+      <p><strong>Director:</strong> Naoko Yamada</p>
+      <p><strong>Duration:</strong> 2h 10m | <strong>Genre:</strong> Animation, Drama, Romance | <strong>Rating:</strong> 4.5/5</p>
+      <p><strong>Release Date:</strong> September 17, 2016 (Japan)</p>
+      <p><strong>Synopsis:</strong> A deaf girl, Shoko, is bullied by the popular Shoya. As Shoya continues to bully Shoko, the class turns its back on him. Shoko transfers and Shoya grows up as an outcast. Alone and depressed, the regretful Shoya finds Shoko to make amends.</p>
+      <a href="https://www.miruro.to/watch/20954/a-silent-voice/episode-1" target="_blank" class="btn-trailer">Watch The Movie</a>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 MovieSite | Designed by Ahmad Syarifuddin</p>
+    <a href="#"><i class="fab fa-facebook-f"></i></a>
+    <a href="#"><i class="fab fa-twitter"></i></a>
+    <a href="#"><i class="fab fa-youtube"></i></a>
+  </footer>
+
+  <!-- JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

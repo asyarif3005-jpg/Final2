@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weathering With You - Characters</title>
+
+  <!-- Bootstrap & Font Awesome -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    body {
+      background: linear-gradient(135deg, #0a0a0a, #1f1f1f);
+      color: #fff;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .page-header {
+      margin-top: 30px;
+      padding: 30px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 20px;
+      box-shadow: 0 4px 20px rgba(255, 255, 255, 0.05);
+    }
+
+    .page-header h1 {
+      font-weight: 700;
+      letter-spacing: 1px;
+      margin-bottom: 20px;
+    }
+
+    .back-btn {
+      background-color: #ffc107;
+      color: #000;
+      font-weight: 500;
+      transition: 0.3s;
+      border-radius: 30px;
+      padding: 10px 20px;
+    }
+
+    .back-btn:hover {
+      background-color: #e0a800;
+      color: #fff;
+    }
+
+    .character-card {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      height: 100%;
+    }
+
+    .character-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 25px rgba(255,255,255,0.1);
+    }
+
+    .character-img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+      border-bottom: 2px solid rgba(255,255,255,0.1);
+    }
+
+    .character-name {
+      color: #ffc107;
+      font-weight: 600;
+    }
+
+    .card-text {
+      color: #ccc;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      background: rgba(0, 0, 0, 0.9);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container mt-4">
+    <div class="page-header text-center text-white">
+      <h1><i class="fas fa-users me-2 text-warning"></i> Characters of Weathering With You</h1>
+      <a href="Movie3.html" class="btn back-btn mt-2"><i class="fas fa-arrow-left me-2"></i> Back to Movie</a>
+    </div>
+  </div>
+
+  <div class="container mt-5">
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 row-cols-xl-5 g-4">
+      
+      <!-- Character Cards -->
+      <div class="col">
+        <div class="character-card">
+          <img src="imagess/pis2.webp" class="character-img" alt="Shoya Ishida">
+          <div class="p-3">
+            <h5 class="character-name">Hodaka Morishima - Kotaro Daigo</h5>
+            <p class="card-text">A runaway high school student who moves to Tokyo to escape his troubled home life.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="character-card">
+          <img src="imagess/pis1.webp" class="character-img" alt="Shoko Nishimiya">
+          <div class="p-3">
+            <h5 class="character-name">Hina Amano - Nana Mori</h5>
+            <p class="card-text">A cheerful girl known as the “Sunshine Girl” who can control the weather and bring sunshine through her prayers.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="character-card">
+          <img src="imagess/pis3.webp" class="character-img" alt="Yuzuru Nishimiya">
+          <div class="p-3">
+            <h5 class="character-name">Natsumi Suga - Tsubasa Honda</h5>
+            <p class="card-text">Keisuke’s lively and kind niece who helps Hodaka and Hina with their work.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="character-card">
+          <img src="imagess/pis4.webp" class="character-img" alt="Miyako Ishida">
+          <div class="p-3">
+            <h5 class="character-name">Keisuke Suga - Shun Oguri</h5>
+            <p class="card-text">A publishing company owner who becomes Hodaka’s boss and a father figure to him.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="character-card">
+          <img src="imagess/pis5.webp" class="character-img" alt="Yaeko Nishimiya">
+          <div class="p-3">
+            <h5 class="character-name">Mitsuha Miyamizu - Mone Kamishiraishi</h5>
+            <p class="card-text">A young woman who works at a jewelry shop; she briefly appears helping Hodaka buy a ring for Hina.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="character-card">
+          <img src="imagess/pis6.webp" class="character-img" alt="Miyoko Sahara">
+          <div class="p-3">
+            <h5 class="character-name">Nagi Amano - Sakura Kiryu</h5>
+            <p class="card-text">Hina’s younger brother who is smart, mature, and cares deeply for his sister.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="character-card">
+          <img src="imagess/pis7.webp" class="character-img" alt="Miki Kawai">
+          <div class="p-3">
+            <h5 class="character-name">Asuka Suga - Yūko Miyamura </h5>
+            <p class="card-text">Keisuke Suga’s little daughter and she is cheerful, innocent, and loves her father very much.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="character-card">
+          <img src="imagess/pis8.webp" class="character-img" alt="Naoka Ueno">
+          <div class="p-3">
+            <h5 class="character-name">Fumi Tachibana - Chieko Baisho</h5>
+            <p class="card-text">A kind and gentle old woman who hires Hina to bring sunshine for a family event and she is also Taki Tachibana’s grandmother</p>
+          </div>
+        </div>
+      </div>
+
+
+
+    </div>
+  </div>
+
+  <footer class="text-white text-center py-4 mt-5">
+    <div class="container">
+      <p class="mb-0">&copy; 2019 Weathering With You. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
